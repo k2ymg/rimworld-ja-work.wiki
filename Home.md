@@ -49,14 +49,10 @@ C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Mods\Core\Languages
 
 # 未翻訳
 
-- CargoPilot58
 - EnvoyOfTheStars98
-- OverwatchSniper1
 - Philosopher82
 - StreetPeddler61
-- TechHead7
 - Plant_Bush
-- JourneyOffer
 
 # 意図的な改変
 ## 品質(Quality)
